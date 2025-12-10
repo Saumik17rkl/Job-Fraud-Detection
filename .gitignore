@@ -21,6 +21,7 @@ ENV/
 
 # ---- ML / Data ----
 data/
+bert_tiny_finetuned/
 datasets/
 mlruns/
 models/
